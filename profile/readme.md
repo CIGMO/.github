@@ -12,7 +12,8 @@
       </p>
       <p>
         It is a collaborative effort by researchers at Brown University, 
-        the Courant Institute at New York University, and Georgia Tech. 
+        the Courant Institute at New York University, Georgia Tech, 
+        the University of Texas at Austin, and Vanderbilt University. 
       </p>
       <p>
         CIGMO is funded by the US Department of Energy and the National Nuclear Security Administration under the PSAAP IV program.
